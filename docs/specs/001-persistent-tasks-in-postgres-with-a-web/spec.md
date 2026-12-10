@@ -1,7 +1,7 @@
 ---
 spec_id: 001-persistent-tasks-in-postgres-with-a-web
 title: Persistent tasks in Postgres with a web UI to list and create tasks
-status: draft
+status: approved
 priority: P1
 shape: gitops-app
 ---
@@ -72,3 +72,4 @@ As an API client, I want the existing task API to keep working as before, so tha
 
 - 2026-12-10 created
 - 2026-12-10 priority P1 proposed: P1: normal bug or feature
+- 2026-12-10 approved
